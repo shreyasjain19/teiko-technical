@@ -1,0 +1,27 @@
+============================================================
+PART 4: DATA SUBSET ANALYSIS
+Filter: melanoma · miraclib · PBMC · time_from_treatment_start = 0
+============================================================
+
+Total samples in subset: 656
+
+Q1: Samples per project
+project_id  sample_count
+      prj1           384
+      prj3           272
+
+Q2: Subjects by response
+response  subject_count
+      no            325
+     yes            331
+
+Q3: Subjects by sex
+sex  subject_count
+  F            312
+  M            344
+
+Q4: Average B cell count — melanoma males, responders, time=0
+  Samples (n): 184
+  Average B cell count: 10401.28
+
+============================================================

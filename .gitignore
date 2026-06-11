@@ -1,0 +1,4 @@
+.venv/
+clinical_trial.db
+__pycache__/
+*.pyc

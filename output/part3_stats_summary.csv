@@ -1,0 +1,6 @@
+population,n_responders,n_non_responders,median_responders,median_non_resp,mean_responders,mean_non_resp,shapiro_p_resp,shapiro_p_non_resp,test_used,U_statistic,p_value,p_bonferroni,significant,significance
+b_cell,993,975,9.4323,9.7884,9.7976,9.9963,0.0,0.0,Mann-Whitney U,459971.0,0.055702,0.278512,False,ns
+cd8_t_cell,993,975,24.728,24.6031,24.8819,24.9439,0.0018,0.0033,Mann-Whitney U,478176.0,0.639086,1.0,False,ns
+cd4_t_cell,993,975,30.2206,29.6576,30.5378,29.9023,0.0074,0.3571,Mann-Whitney U,515276.0,0.013344,0.066721,False,ns
+nk_cell,993,975,14.5093,14.7991,14.8409,15.0732,0.0,0.0,Mann-Whitney U,464546.0,0.121051,0.605254,False,ns
+monocyte,993,975,19.6097,19.9423,19.9418,20.0843,0.0,0.0174,Mann-Whitney U,466510.0,0.16315,0.815751,False,ns
